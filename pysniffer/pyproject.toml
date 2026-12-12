@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pysniffer"
+version = "2.0.0"
+description = "Dependency-free packet sniffer with live web dashboard, attack detection and a learn mode"
+requires-python = ">=3.9"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+pysniffer = "pysniffer.cli:main"
+
+[tool.setuptools]
+packages = ["pysniffer"]
