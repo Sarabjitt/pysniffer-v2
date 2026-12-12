@@ -3,7 +3,7 @@
 **A packet sniffer you can actually learn from.** Pure Python, zero dependencies, with a live web
 dashboard, built-in attack detection, and a byte-by-byte *explain mode*.
 
-![tests](https://github.com/Sarabjitt/Netlens)
+![tests](https://github.com/Sarabjitt/pysniffer-v2)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 > 📸 *Add a screenshot or GIF of the dashboard here: `docs/dashboard.png`*
